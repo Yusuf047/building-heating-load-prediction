@@ -1,0 +1,25 @@
+{
+  "rows": 768,
+  "split": {
+    "train": 429,
+    "validation": 108,
+    "test": 231
+  },
+  "selected_layers": [
+    150,
+    75,
+    25
+  ],
+  "selected_settings": {
+    "activation": "tanh",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "dropout": 0.0
+  },
+  "seed": 42,
+  "versions": {
+    "python": "3.13.18",
+    "tensorflow": "2.22.1",
+    "scikit-learn": "1.10.0"
+  }
+}

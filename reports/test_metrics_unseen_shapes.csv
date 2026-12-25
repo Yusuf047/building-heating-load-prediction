@@ -1,0 +1,5 @@
+model,RMSE,MAE,R2
+Mean baseline,10.8517,9.791,-0.1581
+Linear regression,6.4473,4.3873,0.5912
+Random forest,6.2811,4.8357,0.612
+Neural network,5.6543,4.1225,0.6856

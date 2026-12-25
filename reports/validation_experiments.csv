@@ -1,0 +1,11 @@
+stage,model,epochs,val_RMSE
+1 architecture,A1 [32],249,2.8524
+1 architecture,A2 [100],160,2.8195
+1 architecture,"A3 [100, 50]",78,2.7994
+1 architecture,"A4 [150, 75, 25]",64,2.7854
+1 architecture,"A5 [64, 64]",102,2.857
+2 tuning,tanh activation,458,0.5567
+2 tuning,tanh + RMSprop,122,3.6513
+2 tuning,tanh + learning rate 0.0005,500,1.0344
+2 tuning,tanh + dropout 0.1,500,0.9977
+2 tuning,tanh + dropout 0.2,393,2.0665
